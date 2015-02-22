@@ -31,7 +31,7 @@ http://vim.wikia.com/wiki/Search_and_replace
 
 ### PgUp and PgDn
 
- CTRL-f
+ CTRL-f  
  CTRL-b
 
 ### Delete content from cursor down
